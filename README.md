@@ -22,7 +22,7 @@ Desenvolver um programa em **C com MPI** no qual cada processo calcule a soma lo
 ### Compilar o código
 - **Usando mpicc manualmente:**
 ``` bash
-mpicc mpicc media_mpi.c -o media_mpi
+mpicc media_mpi.c -o media_mpi
 ```
 - Isso criará o executável `media_mpi`.
 
